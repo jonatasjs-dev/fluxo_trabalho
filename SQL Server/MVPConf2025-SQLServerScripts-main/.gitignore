@@ -1,0 +1,83 @@
+# ================================
+# .gitignore para projetos SQL Server
+# Autor: Prof. Landry Duailibe
+# Evento: MVP Conf 2025
+# ================================
+
+# --- Arquivos de sistema e temporários ---
+*.tmp
+*.temp
+*.bak
+*.log
+*.old
+*.orig
+*.dbmdl
+*.dbproj.schemaview
+*.mdf
+*.ldf
+*.ndf
+
+# --- Arquivos do SQL Server Management Studio (SSMS) ---
+*.user
+*.suo
+*.cache
+*.vspscc
+*.vssscc
+*.sqlproj.user
+*.sqlproj
+*.sqlsettings
+*.dbmdl
+
+# --- Arquivos de backup e restore ---
+*.bak
+*.trn
+*.dif
+
+# --- Diretórios do Visual Studio e VS Code ---
+.vs/
+.vscode/
+.vscode-test/
+*.code-workspace
+
+# --- Pastas e arquivos temporários do Windows ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Arquivos de build ou temporários de scripts ---
+bin/
+obj/
+temp/
+debug/
+release/
+
+# --- Arquivos gerados por ferramentas de comparação ou merge ---
+*.orig
+*.rej
+*.diff
+*.patch
+
+# --- Arquivos de ambiente ---
+.env
+.env.*
+
+# --- Logs e saídas ---
+*.log
+logs/
+output/
+dump/
+
+# --- Documentos temporários do Office ou PDF ---
+~$*
+*.tmp.pdf
+*.tmp.docx
+*.tmp.xlsx
+
+# --- Exceções ---
+!*.sql
+!*.md
+!LICENSE
+!README.md
+
+# Mantém apenas os scripts e documentação do projeto
